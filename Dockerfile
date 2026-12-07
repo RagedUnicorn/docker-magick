@@ -1,7 +1,7 @@
 ############################################
 # ImageMagick runtime image
 ############################################
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # renovate: datasource=repology depName=alpine_3_24/imagemagick versioning=loose
 ARG IMAGEMAGICK_VERSION=7.1.2.36-r0
@@ -18,7 +18,7 @@ LABEL org.opencontainers.image.title="ImageMagick on Alpine Linux" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.version="${VERSION}" \
       org.opencontainers.image.created="${BUILD_DATE}" \
-      org.opencontainers.image.base.name="docker.io/library/alpine:3.24.4"
+      org.opencontainers.image.base.name="docker.io/library/alpine:3.25.0"
 
 # ImageMagick and its format delegates from the Alpine community repository.
 # PNG and GIF coders are part of the main imagemagick package; JPEG, WebP,
