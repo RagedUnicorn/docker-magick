@@ -4,7 +4,7 @@
 FROM alpine:3.25.0
 
 # renovate: datasource=repology depName=alpine_3_24/imagemagick versioning=loose
-ARG IMAGEMAGICK_VERSION=7.1.2.36-r0
+ARG IMAGEMAGICK_VERSION=7.1.2.37-r0
 ARG BUILD_DATE
 ARG VERSION
 
